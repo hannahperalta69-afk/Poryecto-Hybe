@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transformación Digital Sostenible en HYBE</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#070707;
+color:white;
+overflow-x:hidden;
+line-height:1.9;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:15px;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(10px);
+z-index:1000;
+text-align:center;
+box-shadow:0 0 20px rgba(255,0,140,0.4);
+}
+
+.logo{
+font-size:2rem;
+font-weight:bold;
+letter-spacing:3px;
+color:#ff4fc3;
+margin-bottom:10px;
+text-shadow:0 0 15px #ff00aa;
+}
+
+nav button{
+background:#ff008c;
+border:none;
+padding:12px 18px;
+margin:5px;
+border-radius:50px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.4s;
+}
+
+nav button:hover{
+transform:scale(1.08);
+background:#9500ff;
+box-shadow:0 0 20px #ff00aa;
+}
+
+.section{
+min-height:100vh;
+padding:130px 10%;
+display:none;
+background:linear-gradient(
+135deg,
+#0a0a0a,
+#180020,
+#250030
+);
+}
+
+.active{
+display:block;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero-title{
+font-size:4.5rem;
+text-align:center;
+color:#ff4fc3;
+text-shadow:0 0 25px #ff00aa;
+}
+
+.subtitle{
+text-align:center;
+font-size:1.4rem;
+margin-top:20px;
+color:#f2d7ff;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:25px;
+margin-top:30px;
+backdrop-filter:blur(10px);
+transition:0.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,0,140,0.18);
+box-shadow:0 0 25px rgba(255,0,140,0.5);
+}
+
+h2{
+color:#ff4fc3;
+margin-bottom:20px;
+font-size:2.2rem;
+}
+
+h3{
+color:#ffb3e6;
+margin-bottom:15px;
+}
+
+.member-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.member-card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+transition:0.4s;
+}
+
+.member-card:hover{
+transform:scale(1.05);
+background:rgba(149,0,255,0.25);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:25px;
+background:rgba(0,0,0,0.4);
+}
+
+th,td{
+padding:15px;
+border:1px solid #ff4fc3;
+text-align:left;
+}
+
+th{
+background:#ff008c;
+}
+
+.quote{
+text-align:center;
+font-style:italic;
+font-size:1.3rem;
+margin-top:40px;
+color:#ffd6f4;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+color:#999;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">💜 HYBE x BTS</div>
+
+<nav>
+<button onclick="showSection(0)">🏠 Inicio</button>
+<button onclick="showSection(1)">📌 Problema</button>
+<button onclick="showSection(2)">🔍 DOFA</button>
+<button onclick="showSection(3)">🎯 Objetivos</button>
+<button onclick="showSection(4)">📋 Plan</button>
+<button onclick="showSection(5)">📊 Seguimiento</button>
+<button onclick="showSection(6)">💜 BTS y ARMY</button>
+<button onclick="showSection(7)">✨ Conclusión</button>
+</nav>
+
+</header>
+
+<!-- INICIO -->
+
+<div class="section active" id="sec0">
+
+<h1 class="hero-title">
+Transformación Digital Sostenible en HYBE
+</h1>
+
+<p class="subtitle">
+BTS y ARMY como agentes de cambio organizacional
+</p>
+
+<div class="card">
+
+<h2>Introducción</h2>
+
+<p>
+Este proyecto académico analiza la transformación digital de HYBE Corporation,
+empresa líder del entretenimiento global y casa disquera de BTS,
+desde una perspectiva enfocada en sostenibilidad,
+responsabilidad social corporativa y gestión del talento humano.
+</p>
+
+<p>
+La industria musical ha cambiado radicalmente gracias a la digitalización,
+las plataformas interactivas y las nuevas dinámicas de consumo cultural.
+HYBE representa uno de los casos más importantes
+de innovación tecnológica dentro del entretenimiento global.
+</p>
+
+<p>
+A través de plataformas como Weverse,
+la empresa logró fortalecer la interacción entre artistas y fandoms,
+permitiendo conexiones globales en tiempo real,
+streamings internacionales y experiencias digitales personalizadas.
+</p>
+
+<p>
+Sin embargo,
+este crecimiento también ha generado problemáticas ambientales
+relacionadas con la producción masiva de álbumes,
+photocards y merchandising,
+provocando un incremento considerable de residuos plásticos y electrónicos.
+</p>
+
+<p>
+Autores: Hannah Peralta y Juan Pablo Torres.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Contexto Organizacional</h2>
+
+<p>
+HYBE Corporation se consolidó como una de las empresas más importantes
+de la industria musical gracias a su capacidad de innovación tecnológica,
+estrategias digitales y expansión global del K-pop.
+</p>
+
+<p>
+El crecimiento de BTS permitió posicionar a HYBE
+como una organización influyente dentro de la cultura digital contemporánea.
+</p>
+
+<p>
+Además,
+la comunidad ARMY se convirtió en un actor fundamental
+dentro del ecosistema digital,
+participando activamente en campañas sociales,
+movimientos culturales y estrategias de engagement global.
+</p>
+
+</div>
+
+<p class="quote">
+“Love yourself, speak yourself.” 💜
+</p>
+
+</div>
+
+<!-- PROBLEMA -->
+
+<div class="section" id="sec1">
+
+<h2>📌 Justificación del Problema</h2>
+
+<div class="card">
+
+<p>
+HYBE revolucionó la industria musical mediante herramientas digitales innovadoras,
+plataformas interactivas y estrategias de comunicación global.
+</p>
+
+<p>
+La implementación de Weverse,
+el uso de inteligencia artificial y la expansión del contenido digital
+permitieron conectar a millones de personas alrededor del mundo.
+</p>
+
+<p>
+Sin embargo,
+el crecimiento acelerado de la industria también generó impactos ambientales y sociales significativos.
+</p>
+
+<p>
+Las estrategias de marketing basadas en coleccionismo,
+múltiples versiones y photocards
+incentivan el consumo masivo,
+provocando residuos difíciles de gestionar.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Impactos Positivos</h2>
+
+<p>
+• Conexión global entre artistas y fandoms.<br><br>
+• Accesibilidad internacional mediante plataformas digitales.<br><br>
+• Traducción automática y experiencias virtuales.<br><br>
+• Mayor participación de los fans en comunidades digitales.<br><br>
+• Expansión cultural del K-pop.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Impactos Negativos</h2>
+
+<p>
+• Producción masiva de residuos plásticos.<br><br>
+• Alto consumo energético de plataformas digitales.<br><br>
+• Obsolescencia de productos electrónicos.<br><br>
+• Burnout en artistas y trabajadores.<br><br>
+• Presión emocional derivada del consumo y coleccionismo.
+</p>
+
+</div>
+
+</div>
+
+<!-- DOFA -->
+
+<div class="section" id="sec2">
+
+<h2>🔍 Diagnóstico DOFA</h2>
+
+<div class="member-grid">
+
+<div class="member-card">
+<h3>Fortalezas</h3>
+<p>
+Innovación tecnológica, liderazgo cultural,
+comunidad ARMY global y reconocimiento internacional.
+</p>
+</div>
+
+<div class="member-card">
+<h3>Debilidades</h3>
+<p>
+Uso excesivo de plástico,
+presión organizacional y producción masiva de contenido.
+</p>
+</div>
+
+<div class="member-card">
+<h3>Oportunidades</h3>
+<p>
+Implementar sostenibilidad corporativa,
+productos ecológicos y liderazgo ambiental.
+</p>
+</div>
+
+<div class="member-card">
+<h3>Amenazas</h3>
+<p>
+Críticas sociales,
+regulaciones ESG y daño reputacional.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- OBJETIVOS -->
+
+<div class="section" id="sec3">
+
+<h2>🎯 Objetivos</h2>
+
+<div class="card">
+
+<h3>Objetivo General</h3>
+
+<p>
+Diseñar una estrategia de transformación digital sostenible para HYBE Corporation
+integrando innovación tecnológica,
+sostenibilidad y responsabilidad social.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Objetivos Específicos</h3>
+
+<p>
+• Identificar brechas de sostenibilidad digital.<br><br>
+• Reducir impacto ambiental.<br><br>
+• Fortalecer bienestar organizacional.<br><br>
+• Involucrar a BTS y ARMY como agentes de cambio.
+</p>
+
+</div>
+
+</div>
+
+<!-- PLAN -->
+
+<div class="section" id="sec4">
+
+<h2>📋 Plan de Acción</h2>
+
+<table>
+
+<tr>
+<th>Estrategia</th>
+<th>Actividad</th>
+<th>Tiempo</th>
+</tr>
+
+<tr>
+<td>Digitalización Verde</td>
+<td>Uso de energías renovables</td>
+<td>2026-2027</td>
+</tr>
+
+<tr>
+<td>Álbumes Ecológicos</td>
+<td>Materiales reciclables</td>
+<td>2026</td>
+</tr>
+
+<tr>
+<td>Participación ARMY</td>
+<td>Campañas sostenibles</td>
+<td>Continuo</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- SEGUIMIENTO -->
+
+<div class="section" id="sec5">
+
+<h2>📊 Seguimiento y Control</h2>
+
+<div class="card">
+
+<p>
+El seguimiento del proyecto se realizará mediante auditorías ESG,
+encuestas organizacionales
+y evaluación continua de sostenibilidad.
+</p>
+
+</div>
+
+</div>
+
+<!-- BTS -->
+
+<div class="section" id="sec6">
+
+<h2>💜 BTS y ARMY</h2>
+
+<div class="member-grid">
+
+<div class="member-card">
+<h3>RM</h3>
+<p>Liderazgo global y representación cultural.</p>
+</div>
+
+<div class="member-card">
+<h3>Jin</h3>
+<p>Empatía y conexión emocional.</p>
+</div>
+
+<div class="member-card">
+<h3>SUGA</h3>
+<p>Creatividad artística y producción.</p>
+</div>
+
+<div class="member-card">
+<h3>j-hope</h3>
+<p>Energía positiva y trabajo colaborativo.</p>
+</div>
+
+<div class="member-card">
+<h3>Jimin</h3>
+<p>Sensibilidad artística y empatía.</p>
+</div>
+
+<div class="member-card">
+<h3>V</h3>
+<p>Expresión visual y creatividad.</p>
+</div>
+
+<div class="member-card">
+<h3>Jungkook</h3>
+<p>Influencia global en nuevas generaciones.</p>
+</div>
+
+<div class="member-card">
+<h3>ARMY 💜</h3>
+<p>Comunidad digital activa y organizada.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- CONCLUSION -->
+
+<div class="section" id="sec7">
+
+<h2>✨ Conclusión</h2>
+
+<div class="card">
+
+<p>
+La transformación digital debe desarrollarse junto a sostenibilidad,
+ética y responsabilidad social corporativa.
+</p>
+
+<p>
+HYBE representa un caso importante
+para comprender cómo las organizaciones
+pueden equilibrar innovación tecnológica
+y sostenibilidad ambiental.
+</p>
+
+<p>
+BTS y ARMY demuestran que las comunidades digitales
+pueden convertirse en agentes reales de transformación social.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+💜 Proyecto académico — Hannah Peralta y Juan Pablo Torres
+
+</footer>
+
+<script>
+
+function showSection(n){
+
+document.querySelectorAll('.section').forEach(sec=>{
+sec.classList.remove('active');
+});
+
+document.getElementById('sec'+n).classList.add('active');
+
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+
+}
+
+</script>
+
+</body>
+</html>
